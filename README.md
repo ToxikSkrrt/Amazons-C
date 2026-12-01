@@ -1,5 +1,15 @@
 # amazons-c
 
+## Description
+
+Implementation in C of the tabletop game "Game of the Amazons" with CLI/GUI support, Player vs. IA and Player vs. Player.
+Below is the original README of the project.
+
+## Other projects
+Check all my projects on this [page](https://github.com/ToxikSkrrt/Projects).
+
+---
+
 Une implémentation en C du jeu de plateau "Game of the Amazons" avec support CLI, GUI (GTK4), IA avancée et mode multijoueur réseau.
 
 ---
@@ -609,8 +619,3 @@ Ce projet est développé dans un cadre académique.
 ## Contribution
 
 Les contributions sont les bienvenues ! N'hésitez pas à ouvrir une issue ou une pull request.
-
-
-## Other projects
-Check all my projects on this [page](https://github.com/ToxikSkrrt/Projects).
-
