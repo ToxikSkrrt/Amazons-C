@@ -3,6 +3,7 @@
 ## Description
 
 Implementation in C of the tabletop game "Game of the Amazons" with CLI/GUI support, Player vs. IA and Player vs. Player.
+
 Below is the original README of the project.
 
 ## Other projects
