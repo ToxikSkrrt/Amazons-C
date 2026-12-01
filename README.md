@@ -609,3 +609,8 @@ Ce projet est développé dans un cadre académique.
 ## Contribution
 
 Les contributions sont les bienvenues ! N'hésitez pas à ouvrir une issue ou une pull request.
+
+
+## Other projects
+Check all my projects on this [page](https://github.com/ToxikSkrrt/Projects).
+
